@@ -2,8 +2,8 @@
 import Navbar from "./Components/Navbar";
 import Hero from "./Components/Hero";
 import TechnologyList from "./Components/TechnologyList";
+import YourStack from "./Components/YourStack";
 import './App.css'
-
 function App() {
  
 
@@ -14,6 +14,7 @@ function App() {
       <main>
         <Hero />
         <TechnologyList />
+        <YourStack />
    
 
       </main>
