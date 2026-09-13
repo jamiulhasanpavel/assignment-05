@@ -1,3 +1,5 @@
+import logo from "../assets/logo-text.png";
+
 function Footer() {
   return (
     <footer className="border-t border-gray-200">
@@ -5,9 +7,11 @@ function Footer() {
         <div className="flex flex-col justify-between gap-6 md:flex-row">
 
           <div>
-            <h3 className="font-bold">
-              Dev Stack
-            </h3>
+            <img
+              src={logo}
+              alt="Dev Stack Logo"
+              className="h-12 w-auto object-contain"
+            />
 
             <p className="mt-2 max-w-sm text-sm text-gray-500">
               Curate your ideal development stack and
