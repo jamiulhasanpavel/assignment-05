@@ -1,17 +1,17 @@
+import logo from "../assets/logo-text.png";
+
 function Navbar() {
   return (
     <nav className="border-b border-gray-200">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        
+
         {/* Logo */}
         <div className="flex items-center gap-2">
-          <div className="flex h-7 w-7 items-center justify-center rounded bg-pink-500 text-xs font-bold text-white">
-            DS
-          </div>
-
-          <span className="font-bold">
-            Dev Stack
-          </span>
+          <img
+            src={logo}
+            alt="Dev Stack Logo"
+            className="h-20 w-20 object-contain"
+          />
         </div>
 
         {/* Navigation */}
@@ -36,6 +36,7 @@ function Navbar() {
             Sign Up
           </button>
         </div>
+
       </div>
     </nav>
   );

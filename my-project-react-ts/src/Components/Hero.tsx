@@ -1,7 +1,9 @@
+import bannerStack from "../assets/banner-stack.png";
+
 function Hero() {
   return (
     <section className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-10 px-6 py-16 md:flex-row">
-      
+
       {/* Left */}
       <div className="max-w-xl">
         <h1 className="text-4xl font-bold leading-tight md:text-5xl">
@@ -32,9 +34,9 @@ function Hero() {
       {/* Right */}
       <div>
         <img
-          src="/images/hero-stack.png"
+          src={bannerStack}
           alt="Development Stack"
-          className="w-72"
+          className="w-80"
         />
       </div>
 
